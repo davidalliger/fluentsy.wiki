@@ -50,9 +50,17 @@ As a user, I would like to see which languages another user speaks, so that I ca
 - If I make a change, there will be a button at the bottom of the form that says, "Save Changes." When clicked, it will submit the form.
 - If I submit the form with invalid data, the form will remain, populated with my previous responses. I will receive one or more error messages explaining why the data is invalid.
 - If I submit the form with valid data, the modal will close and I will see my changes reflected on my profile page.
-## Delete a Language
+## Remove a Language
 As a registered and logged-in user, I would like to be able to remove a language from my profile so that I can indicate to other users that I am no longer interested in practicing that language.
 ### Acceptance Criteria
+- When I am logged in and viewing my profile, I will see a button near my listed languages that says, "Update languages."
+- When I click this button, a modal will appear that lists my languages and proficiency levels.
+- Next to each previously added language, there will be a small garbage can icon. When clicked, this will open a modal that asks if I am sure I want to remove this language from my profile.
+- At the bottom of the modal, there will be two buttons, one that says "Cancel," and one that says "Confirm."
+- If I click the cancel button, no changes are made and the modals will close.
+- If I click the confirm button, the language will be removed from my languages and the confirmation modal will close. There will be a button at the bottom of the form that says, "Save Changes." When clicked, it will submit the form.
+- If I submit the form with invalid data, the form will remain, populated with my previous responses. I will receive one or more error messages explaining why the data is invalid.
+- If I submit the form with valid data, the modal will close and I will see my changes reflected on my profile page.
 # Conversations
 ## Request a Conversation
 ## Accept a Conversation
