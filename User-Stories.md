@@ -127,10 +127,15 @@ As a registered and logged-in user, I want to be able to remove a time slot from
 - When I am logged in, I can view my availability on my profile, as well as on my calendar. When I click on a time slot, a modal will appear displaying its details. At the bottom there will be two buttons, one that says "Edit" and one that says "Remove."
 - When I click the remove button, the time slot will be deleted and my calendar will reflect the changes I made.
 # Search
-## Search by Name
-As a user, I want to be able to search for other users by name, so I can find specific conversation partners.
+## Search by Username
+As a user, I want to be able to search for other users by username, so I can find specific conversation partners.
 ### Acceptance Criteria
 - The home feed will display users based on my search criteria. At the top of the page, there will be a search bar. As I type, users will be filtered if their username matches what I type.
 ## Search by Language
-## Search by Country
+As a user, I want to be able to search for other users by language, so I can find conversation partners who speak my target language.
+### Acceptance Criteria
+- The home feed will display users based on my search criteria. Near the top of the page, there will be a dropdown menu I can use to filter the results by language.
 ## Search by Availability
+As a user, I want to be able to search for other users by availability, so I can find conversation partners who are free when I'm free.
+### Acceptance Criteria
+- The home feed will display users based on my search criteria. Near the top of the page, there will be a checkbox that, when clicked, will filter out any users who do not have overlapping availability.
