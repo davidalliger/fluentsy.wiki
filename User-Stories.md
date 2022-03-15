@@ -23,8 +23,11 @@ As a registered user, I want to be able to log in to my account so that I can us
 - At the bottom of the form, there will be a button that says, "Log in." When I click this button, the form will be submitted.
 - If I submit this form with invalid data, the form will remain, populated with my previous responses, except for the password field, which will now be empty. I will receive one or more error messages indicating why the data is invalid.
 - If I submit this form with valid data, I will be logged in to my account and redirected to the home page of the app, which by default will list users that speak the language that is listed first on my profile among the languages I am currently learning.
-- If I submit the form with valid data, my profile page will render with the updated information.
 ## Log Out
+As a registered and logged-in user, I want to be able to log out so that other people who have access to the device I'm using can't use my account.
+### Acceptance criteria
+- When I am logged in, the navigation bar will include a user icon. When this is clicked, a dropdown menu will appear.
+- At the bottom of the dropdown menu, there will be an option to log out. When I click this option, I will be logged out of the app and redirected to the landing page.
 # Languages
 ## Add a Language
 ## View Languages
