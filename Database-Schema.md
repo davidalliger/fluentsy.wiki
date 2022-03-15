@@ -55,6 +55,14 @@
 | userId | int | foreign key, not null |
 | startTime | timestamp | not null |
 | endTime | timestamp| not null |
+| recurring | boolean | not null |
+| sunday | boolean | |
+| monday | boolean | |
+| tuesday | boolean | |
+| wednesday | boolean | |
+| thursday | boolean | |
+| friday | boolean | |
+| saturday | boolean | |
 * userId references table Users
 # Interests
 | name | data type | constraints |
