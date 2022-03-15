@@ -1,4 +1,4 @@
-![Database Diagram](https://user-images.githubusercontent.com/88861592/158299385-b60dea62-ef0d-4625-a504-d78693c1710e.png)
+![Database Diagram](https://user-images.githubusercontent.com/88861592/158299838-26d75b4f-9f4a-44da-8783-94c8c8d6bce8.png)
 # Languages
 | name | data type | constraints |
 |------|-----------|-------------|
@@ -20,6 +20,7 @@
 | birthday | date | |
 | nativeLanguageId | int | foreign key, not null |
 | preferredTool | varchar | |
+| onlineNow | boolean | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * nativeLanguageId references table Languages
