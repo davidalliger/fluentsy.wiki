@@ -39,11 +39,10 @@
 - A user can read a review on his or her own profile or another user's profile.
 - A registered and logged-in user can update a review he or she created.
 - A registered and logged-in user can delete a review he or she created.
-# Possible Future Updates
 ## 8. Direct messaging
 - A registered and logged-in user can send a direct message to another user.
 - A registered and logged-in user can view his or her direct message conversations.
-## 8. Video calling
+## 9. Video calling
 - A registered and logged-in user can initiate a video call with another user who is currently online.
 - A registered and logged-in user can answer a video call he or she receives from another user.
 - A registered and logged-in user can end a video call with another user.
