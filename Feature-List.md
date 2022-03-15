@@ -23,8 +23,8 @@
 - A registered and logged-in user can delete an available time slot from his or her own calendar.
 ## 5. Search
 - A user can search for other users by name.
-- A user can search for other users by languages.
-- A user can search for other users by country.
+- A user can search for other users by language.
+- A registered and logged-in user can search for other users by availability.
 # Possible Future Updates
 ## 6. Interests
 - A registered and logged-in user can create and/or add an interest to his or her profile.
