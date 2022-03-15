@@ -128,6 +128,9 @@ As a registered and logged-in user, I want to be able to remove a time slot from
 - When I click the remove button, the time slot will be deleted and my calendar will reflect the changes I made.
 # Search
 ## Search by Name
+As a user, I want to be able to search for other users by name, so I can find specific conversation partners.
+### Acceptance Criteria
+- The home feed will display users based on my search criteria. At the top of the page, there will be a search bar. As I type, users will be filtered if their username matches what I type.
 ## Search by Language
 ## Search by Country
 ## Search by Availability
