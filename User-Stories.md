@@ -61,6 +61,9 @@ As a registered and logged-in user, I would like to be able to remove a language
 - If I click the confirm button, the language will be removed from my languages and the confirmation modal will close. There will be a button at the bottom of the form that says, "Save Changes." When clicked, the modal will close and I will see my changes reflected on my profile page.
 # Conversations
 ## Request a Conversation
+As a registered and logged-in user, I want to be able to invite another user to have a conversation with me so that I can practice my speaking skills in a target language.
+### Acceptance Criteria
+- When I am logged in and viewing another user's profile, I will see a button near the top of the page that says, "Schedule a call."
 ## Accept a Conversation
 ## Decline a Conversation
 ## Suggest Changes to a Conversation
