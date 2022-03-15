@@ -18,7 +18,6 @@
 | intro | text | not null |
 | birthday | date | |
 | native_language_id | int | foreign key, not null |
-| preferred_platform | varchar | |
 | online_now | boolean | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
