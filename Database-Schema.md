@@ -28,7 +28,7 @@
 | id | int | primary key, not null |
 | user_id | int | foreign key, not null |
 | language_id | int | foreign key, not null |
-| proficiency_level | varchar | not null |
+| level | varchar | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 * user_id references table Users
