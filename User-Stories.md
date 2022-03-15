@@ -18,3 +18,6 @@
 # Time Slots
 ## Add a Time Slot
 ## View Time Slots
+## Edit Time Slots
+## Remove Time Slots
+# Search
