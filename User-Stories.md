@@ -104,9 +104,28 @@ As a registered and logged-in user, I want to be able to cancel a previously sch
 - When I click this button, the modal will render a confirmation page asking me if I'm sure I want to cancel. If I click "No," I will be returned to the conversation's details page. If I click "Yes," the conversation will be removed from my calendar, and my partner will be notified.
 # Time Slots
 ## Add a Time Slot
+As a registered and logged-in user, I want to be able to add a time slot to my calendar, so that other users will know I am available during that time.
+### Acceptance Criteria
+- When I am logged in, I can view my availability on my profile, as well as on my calendar. In both places, there will be a button that says, "Add Availability." When I click this button on my profile, will be redirected to the calendar view. When I click this button on the calendar view, a modal will appear.
+- The modal will contain a form with a date input, as well as inputs for start time and duration. At the bottom of this form, there will be a button that says "Submit." When clicked, it will submit the form.
+- If I submit the form with invalid data, the form will remain, populated with my previous responses. I will receive one or more error explaining why the data is invalid.
+- If I submit the form with valid data, the new time slot will be added to my calendar.
 ## View Time Slots
+As a user, I want to be able to view another user's available time slots, so I can see if our schedules will line up to enable conversations.
+### Acceptance Criteria
+- When I'm viewing another user's profile, I will be able to see a calendar that displays their availability for the week. There will be back and forward buttons allowing me to view future weeks, as well. When I'm viewing the current week, the back arrow will be grayed out.
 ## Edit Time Slots
+As a registered and logged-in user, I want to be able to edit a time slot on my calendar, so that I can change the duration.
+### Acceptance Criteria
+- When I am logged in, I can view my availability on my profile, as well as on my calendar. When I click on a time slot, a modal will appear displaying its details. At the bottom there will be two buttons, one that says "Edit" and one that says "Remove."
+- When I click the edit button, the modal will render a form that will allow me to change the duration of the time slot.
+- If I submit this form with invalid data, the form will remain, populated with my previous responses. I will receive one or more error explaining why the data is invalid.
+- If I submit this form with valid data, the time slot will be updated and my calendar will reflect the changes I made.
 ## Remove Time Slots
+As a registered and logged-in user, I want to be able to remove a time slot from my calendar, so that I can indicate I am no longer available at the time in question.
+### Acceptance Criteria
+- When I am logged in, I can view my availability on my profile, as well as on my calendar. When I click on a time slot, a modal will appear displaying its details. At the bottom there will be two buttons, one that says "Edit" and one that says "Remove."
+- When I click the remove button, the time slot will be deleted and my calendar will reflect the changes I made.
 # Search
 ## Search by Name
 ## Search by Language
