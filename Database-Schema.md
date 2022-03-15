@@ -1,4 +1,4 @@
-![Database Diagram](https://user-images.githubusercontent.com/88861592/158459683-14356c12-c85d-4c97-971b-943a4d5ecb7f.png)
+![Database Diagram](https://user-images.githubusercontent.com/88861592/158460665-3e0be2b9-9647-4d6a-a184-272b924ae379.png)
 # Languages
 | name | data type | constraints |
 |------|-----------|-------------|
@@ -29,6 +29,8 @@
 | user_id | int | foreign key, not null |
 | language_id | int | foreign key, not null |
 | proficiency_level | varchar | not null |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
 * user_id references table Users
 * language_id references table Languages
 # Conversations
@@ -62,4 +64,6 @@
 | thursday | boolean | |
 | friday | boolean | |
 | saturday | boolean | |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
 * user_id references table Users
