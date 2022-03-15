@@ -9,3 +9,6 @@ A breakdown of the tables and relationships in the application's PostgreSQL data
 
 ## [User Stories](https://github.com/davidalliger/fluentsy/wiki/User-Stories)
 User stories and acceptance criteria for each of the app's MVP features.
+
+## [Wireframes](https://github.com/davidalliger/fluentsy/wiki/Wireframes)
+Wireframes demonstrating how the site will look.
