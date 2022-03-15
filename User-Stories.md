@@ -34,7 +34,7 @@ As a registered and logged-in user, I want to be able to add a language to my pr
 ### Acceptance Criteria
 - When I am logged in and viewing my profile, I will see a button near my listed languages that says, "Update languages."
 - When I click this button, a modal will appear that lists my languages and proficiency levels. Add the bottom of this form, there will be a button that reads, "Add a language."
-- When I click this button, two new fields will appear on the form, one for a language and one for a proficiency level. The button at the bottom of the form will now read, "Submit." When clicked, this button will submit the form.
+- When I click this button, two new fields will appear on the form, one for a language and one for a proficiency level. The button at the bottom of the form will now read, "Save Changes." When clicked, this button will submit the form.
 - If I submit the form with invalid data, the form will remain, populated with my previous responses. I will receive one or more error messages explaining why the data is invalid.
 - If I submit the form with valid data, the modal will close and I will see my changes reflected on my profile page.
 ## View Languages
@@ -42,8 +42,17 @@ As a user, I would like to see which languages another user speaks, so that I ca
 ### Acceptance Criteria
 - When I'm viewing another user's profile, I will be able to see which languages he or she speaks, along with his or her proficiency level in each language. They will be displayed below the user's basic information.
 ## Update a Language
-- As a registered and logged-in user, I would 
+- As a registered and logged-in user, I would like to be able to update one of my languages, so that I can increase my proficiency level as I learn.
+### Acceptance Criteria
+- When I am logged in and viewing my profile, I will see a button near my listed languages that says, "Update languages."
+- When I click this button, a modal will appear that lists my languages and proficiency levels.
+- I can click on the proficiency level of any previously added language and select a new proficiency level from a dropdown menu.
+- If I make a change, there will be a button at the bottom of the form that says, "Save Changes." When clicked, it will submit the form.
+- If I submit the form with invalid data, the form will remain, populated with my previous responses. I will receive one or more error messages explaining why the data is invalid.
+- If I submit the form with valid data, the modal will close and I will see my changes reflected on my profile page.
 ## Delete a Language
+As a registered and logged-in user, I would like to be able to remove a language from my profile so that I can indicate to other users that I am no longer interested in practicing that language.
+### Acceptance Criteria
 # Conversations
 ## Request a Conversation
 ## Accept a Conversation
