@@ -3,3 +3,5 @@ Fluentsy is a language exchange app for aspiring polyglots around the world. Use
 
 ## [Feature List](https://github.com/davidalliger/glotspot/wiki/Feature-List)
 A list of the features needed for a minimum viable product, as well as possible future updates.
+
+## [Database Schema](https://github.com/davidalliger/glotspot/wiki/Feature-List)
