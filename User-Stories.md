@@ -130,12 +130,12 @@ As a registered and logged-in user, I want to be able to remove a time slot from
 ## Search by Username
 As a user, I want to be able to search for other users by username, so I can find specific conversation partners.
 ### Acceptance Criteria
-- The home feed will display users based on my search criteria. At the top of the page, there will be a search bar. As I type, users will be filtered if their username matches what I type.
+- The users feed will display users based on my search criteria. At the top of the page, there will be a search bar. As I type, users will be filtered if their username matches what I type.
 ## Search by Language
 As a user, I want to be able to search for other users by language, so I can find conversation partners who speak my target language.
 ### Acceptance Criteria
-- The home feed will display users based on my search criteria. Near the top of the page, there will be a dropdown menu I can use to filter the results by language.
+- The users feed will display users based on my search criteria. Near the top of the page, there will be a dropdown menu I can use to filter the results by language.
 ## Search by Availability
-As a user, I want to be able to search for other users by availability, so I can find conversation partners who are free when I'm free.
+As a registered and logged-in user, I want to be able to search for other users by availability, so I can find conversation partners who are free when I'm free.
 ### Acceptance Criteria
-- The home feed will display users based on my search criteria. Near the top of the page, there will be a checkbox that, when clicked, will filter out any users who do not have overlapping availability.
+- The users feed will display users based on my search criteria. When I am logged in, there will be a checkbox near the top of the page that, when clicked, will filter out any users who do not have overlapping availability.
