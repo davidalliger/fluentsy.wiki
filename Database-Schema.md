@@ -10,51 +10,51 @@
 | id | int | primary key, not null |
 | username | varchar | unique, not null, 16 characters or less |
 | email | varchar | unique, not null, 255 characters or less |
-| hashedPassword | varchar | not null |
-| imageUrl | varchar | |
+| hashed_password | varchar | not null |
+| img_url | varchar | |
 | country | varchar | not null |
 | state | varchar | |
 | timezone | varchar | not null |
 | intro | text | not null |
 | birthday | date | |
-| nativeLanguageId | int | foreign key, not null |
-| preferredTool | varchar | |
-| onlineNow | boolean | not null |
-| createdAt | timestamp | not null |
-| updatedAt | timestamp | not null |
-* nativeLanguageId references table Languages
+| native_language_id | int | foreign key, not null |
+| preferred_platform | varchar | |
+| online_now | boolean | not null |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
+* native_language_id references table Languages
 # SpokenLanguages
 | name | data type | constraints |
 |------|-----------|-------------|
 | id | int | primary key, not null |
-| userId | int | foreign key, not null |
-| languageId | int | foreign key, not null |
-| proficiencyLevel | varchar | not null |
-* userId references table Users
-* languageId references table Languages
+| user_id | int | foreign key, not null |
+| language_id | int | foreign key, not null |
+| proficiency_level | varchar | not null |
+* user_id references table Users
+* language_id references table Languages
 # Conversations
 | name | data type | constraints |
 |------|-----------|-------------|
 | id | int | primary key, not null |
-| hostId | int | foreign key, not null |
-| guestId | int | foreign key, not null |
-| languageId | int | foreign key, not null |
-| startTime | timestamp | not null |
-| endTime | timestamp| not null |
-| communicationTool | varchar | not null |
+| host_id | int | foreign key, not null |
+| guest_id | int | foreign key, not null |
+| language_id | int | foreign key, not null |
+| start_time | timestamp | not null |
+| end_time | timestamp| not null |
+| platform | varchar | not null |
 | message | text | 255 characters or less |
-| createdAt | timestamp | not null |
-| updatedAt | timestamp | not null |
-* hostId references table Users
-* guestId references table Users
-* languageId references table Languages
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
+* host_id references table Users
+* guest_id references table Users
+* language_id references table Languages
 # TimeSlots
 | name | data type | constraints |
 |------|-----------|-------------|
 | id | int | primary key, not null |
-| userId | int | foreign key, not null |
-| startTime | timestamp | not null |
-| endTime | timestamp| not null |
+| user_id | int | foreign key, not null |
+| start_time | timestamp | not null |
+| end_time | timestamp| not null |
 | recurring | boolean | not null |
 | sunday | boolean | |
 | monday | boolean | |
@@ -63,4 +63,4 @@
 | thursday | boolean | |
 | friday | boolean | |
 | saturday | boolean | |
-* userId references table Users
+* user_id references table Users
