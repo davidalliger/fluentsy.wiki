@@ -1,4 +1,4 @@
-![Database Diagram](https://user-images.githubusercontent.com/88861592/158299190-f923dcb9-be65-4709-bde6-0d47bd8ddf99.png)
+![Database Diagram](https://user-images.githubusercontent.com/88861592/158299385-b60dea62-ef0d-4625-a504-d78693c1710e.png)
 # Languages
 | name | data type | constraints |
 |------|-----------|-------------|
