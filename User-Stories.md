@@ -42,7 +42,7 @@ As a user, I would like to see which languages another user speaks, so that I ca
 ### Acceptance Criteria
 - When I'm viewing another user's profile, I will be able to see which languages he or she speaks, along with his or her proficiency level in each language. They will be displayed below the user's basic information.
 ## Update a Language
-- As a registered and logged-in user, I would like to be able to update one of my languages, so that I can increase my proficiency level as I learn.
+As a registered and logged-in user, I would like to be able to update one of my languages, so that I can increase my proficiency level as I learn.
 ### Acceptance Criteria
 - When I am logged in and viewing my profile, I will see a button near my listed languages that says, "Update languages."
 - When I click this button, a modal will appear that lists my languages and proficiency levels.
