@@ -42,7 +42,7 @@
 | startTime | timestamp | not null |
 | endTime | timestamp| not null |
 | communicationTool | varchar | not null |
-| message | text | |
+| message | text | 255 characters or less |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * hostId references table Users
@@ -70,7 +70,7 @@
 | authorId | int | foreign key, not null |
 | conversationId | int | foreign key, not null |
 | rating | int | not null |
-| content | varchar| not null |
+| content | varchar| not null, 255 characters or less |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * authorId references table Users
