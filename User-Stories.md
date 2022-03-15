@@ -58,7 +58,7 @@ As a registered and logged-in user, I would like to be able to remove a language
 ## Accept a Conversation
 ## Decline a Conversation
 ## Suggest Changes to a Conversation
-# View Conversations
+## View Conversations
 ## Cancel a Conversation
 # Time Slots
 ## Add a Time Slot
