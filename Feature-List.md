@@ -18,9 +18,9 @@
 - A registered and logged-in user can view the details of conversations past and future.
 - A registered and logged-in user can suggest updates to pending conversations to which he or she has been invited.
 - A registered and logged-in user can cancel a conversation at any point before its start time.
-## 4. Availabilities
+## 4. Time Slots
 - A registered and logged-in user can add an available time slot to his or her calendar.
-- A user can view his or her own availability or the availability of another user.
+- A user can view his or her own available time slots or the available time slots of another user.
 - A registered and logged-in user can update an available time slot on his or her own calendar.
 - A registered and logged-in user can delete an available time slot from his or her own calendar.
 ## 5. Search
