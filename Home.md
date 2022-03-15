@@ -6,3 +6,6 @@ A list of the features needed for a minimum viable product, as well as possible 
 
 ## [Database Schema](https://github.com/davidalliger/fluentsy/wiki/Database-Schema)
 A breakdown of the tables and relationships in the application's PostgreSQL database.
+
+## [User Stories](https://github.com/davidalliger/fluentsy/wiki/User-Stories)
+User stories and acceptance criteria for each of the app's MVP features.
