@@ -21,3 +21,5 @@
 ## Edit Time Slots
 ## Remove Time Slots
 # Search
+# Search by Name
+# Search by Language
