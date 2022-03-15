@@ -5,3 +5,4 @@ Fluentsy is a language exchange app for aspiring polyglots around the world. Use
 A list of the features needed for a minimum viable product, as well as possible future updates.
 
 ## [Database Schema](https://github.com/davidalliger/fluentsy/wiki/Database-Schema)
+A breakdown of the tables and relationships in the application's PostgreSQL database.
