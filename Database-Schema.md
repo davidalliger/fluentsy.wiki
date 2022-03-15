@@ -1,4 +1,4 @@
-![Database Diagram](https://user-images.githubusercontent.com/88861592/158299838-26d75b4f-9f4a-44da-8783-94c8c8d6bce8.png)
+![Database Diagram](https://user-images.githubusercontent.com/88861592/158374893-c31af875-2ec9-4f49-8980-2f995868a46c.png)
 # Languages
 | name | data type | constraints |
 |------|-----------|-------------|
@@ -11,7 +11,6 @@
 | username | varchar | unique, not null, 16 characters or less |
 | email | varchar | unique, not null, 255 characters or less |
 | hashedPassword | varchar | not null |
-| displayName | varchar | |
 | imageUrl | varchar | |
 | country | varchar | not null |
 | state | varchar | |
