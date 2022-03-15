@@ -6,7 +6,6 @@
 - A registered user can view his or her own profile.
 - A registered and logged-in user can update the information in his or her profile.
 - A registered and logged-in user can log out of his or her account.
-- A registered and logged-in user can delete his or her account.
 ## 2. Languages
 - A registered and logged-in user can add a spoken language to his or her profile.
 - A user can view the languages spoken by other users on their profiles.
