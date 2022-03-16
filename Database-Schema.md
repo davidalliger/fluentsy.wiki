@@ -1,4 +1,4 @@
-![Database Diagram](https://user-images.githubusercontent.com/88861592/158575525-4e6904b6-bc6d-42c3-8d20-4bad3dd52a42.png)
+![Database Diagram](https://user-images.githubusercontent.com/88861592/158585556-bfc0e7fa-29d7-48f2-a9e4-ada3b7861001.png)
 # Users
 | name | data type | constraints |
 |------|-----------|-------------|
@@ -44,6 +44,8 @@
 | sender_id | int | foreign key, not null |
 | recipient_id | int | foreign key, not null |
 | content | text | not null |
+| user_deleted | boolean | not null |
+| recipient_deleted | boolean | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 * sender_id references table Users
