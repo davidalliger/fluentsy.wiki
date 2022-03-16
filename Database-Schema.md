@@ -31,7 +31,6 @@
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 * user_id references table Users
-* language_id references table Languages
 # Messages
 | name | data type | constraints |
 |------|-----------|-------------|
