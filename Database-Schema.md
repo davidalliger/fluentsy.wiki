@@ -1,4 +1,4 @@
-![Database Diagram](https://user-images.githubusercontent.com/88861592/158585556-bfc0e7fa-29d7-48f2-a9e4-ada3b7861001.png)
+![Database Diagram](https://user-images.githubusercontent.com/88861592/158604212-0f1c5725-0170-46e8-a85f-fea98949b26a.png)
 # Users
 | name | data type | constraints |
 |------|-----------|-------------|
@@ -25,14 +25,10 @@
 | name | data type | constraints |
 |------|-----------|-------------|
 | id | int | primary key, not null |
-| name | varchar | not null |
-# SpokenLanguages
-| name | data type | constraints |
-|------|-----------|-------------|
-| id | int | primary key, not null |
 | user_id | int | foreign key, not null |
-| language_id | int | foreign key, not null |
 | level | varchar | not null |
+| native | boolean | not null |
+| primary | boolean | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 * user_id references table Users
