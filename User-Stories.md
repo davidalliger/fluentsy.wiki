@@ -1,7 +1,16 @@
 # Profiles
 ## C: Create a Profile
 As a registered and logged-in user, I want to be able to create a profile so that I can express myself.
-### Acceptance Criteria,
+### Acceptance Criteria
+- Upon signing up, I will encounter a modal form asking me for additional information. This form will ask me about my native language, which language I am currently learning and my proficiency level in that language. There will be a short message indicating that I will be able to add more languages later. At the bottom of this form, there will be a button that says "Next." When clicked, this button will submit the form.
+- If I submit this form with invalid data, the form will remain, populated with my previous responses. I will receive one or more error messages explaining why the data is invalid (Please select a native language, Please select a language, Please select a proficiency level).
+- If I submit this form with valid data, the modal will render another form asking for more information. On this form, there will be a field in which I can enter my birthday, a checkbox indicating whether or not I would like my age displayed on my profile, fields for country and time zone, and a text area where I can enter a brief paragraph introducing myself to prospective conversation partners. A button at the bottom of the form will read "Next." When I click this button, the form will be submitted.
+- Underneath the submit button, there will be a link that reads "Skip this step." When I click this link, I will be brought to the final form in the sign-up process.
+If I submit the third form with invalid data, the form will remain, populated with my previous responses. I will receive one or more error messages explaining why the data is invalid.
+If I submit the form with valid data, I will be brought to the fourth and final form of the sign up process. Here I will have the opportunity to add a profile image. At the bottom of this form, there will be a button that says "Submit." When I click this button, the form will be submitted.
+Underneath the submit button, there will be a link that reads "Skip this step." When I click this link, my new account will be created and I will be redirected to my new profile page.
+If I submit the fourth form with invalid data, the form will remain, populated with my previous responses. I will receive one or more error messages explaining why the data is invalid.
+If I submit the form with valid data, my new account will be created and I will be redirected to my new profile page.
 # Languages
 ## C: Add a Language
 As a registered and logged-in user, I want to be able to add a language to my profile, so that I can advertise to prospective conversation partners that I would like to practice speaking in this language.
