@@ -1,4 +1,4 @@
-![Database Diagram](https://user-images.githubusercontent.com/88861592/158502082-dc9fb60c-2ce9-46c8-88a2-7778bae0bcf5.png)
+![Database Diagram](https://user-images.githubusercontent.com/88861592/158575525-4e6904b6-bc6d-42c3-8d20-4bad3dd52a42.png)
 # Users
 | name | data type | constraints |
 |------|-----------|-------------|
@@ -6,11 +6,6 @@
 | username | varchar | unique, not null, 16 characters or less |
 | email | varchar | unique, not null, 255 characters or less |
 | hashed_password | varchar | not null |
-# Languages
-| name | data type | constraints |
-|------|-----------|-------------|
-| id | int | primary key, not null |
-| name | varchar | not null |
 # Profiles
 | name | data type | constraints |
 |------|-----------|-------------|
@@ -22,12 +17,15 @@
 | timezone | varchar | not null |
 | intro | text | not null |
 | birthday | date | |
-| native_language_id | int | foreign key, not null |
 | online_now | boolean | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 * user_id references table Users
-* native_language_id references table Languages
+# Languages
+| name | data type | constraints |
+|------|-----------|-------------|
+| id | int | primary key, not null |
+| name | varchar | not null |
 # SpokenLanguages
 | name | data type | constraints |
 |------|-----------|-------------|
