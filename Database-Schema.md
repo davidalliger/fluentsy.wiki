@@ -1,4 +1,4 @@
-![Database Diagram](https://user-images.githubusercontent.com/88861592/158604212-0f1c5725-0170-46e8-a85f-fea98949b26a.png)
+![Database Diagram](https://user-images.githubusercontent.com/88861592/158604729-a8518a7b-b3b3-437b-95ea-d93c0ef492ae.png)
 # Users
 | name | data type | constraints |
 |------|-----------|-------------|
@@ -17,7 +17,6 @@
 | timezone | varchar | not null |
 | intro | text | not null |
 | birthday | date | |
-| online_now | boolean | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 * user_id references table Users
