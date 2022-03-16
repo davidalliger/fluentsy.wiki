@@ -44,11 +44,12 @@ As a user, I would like to see which languages another user speaks, so that I ca
 ### Acceptance Criteria
 - When I'm viewing another user's profile, I will be able to see which languages he or she speaks, along with his or her proficiency level in each language. They will be displayed below the user's username.
 ## U: Edit a Language
-As a registered and logged-in user, I would like to be able to update one of my languages, so that I can increase my proficiency level as I learn.
+As a registered and logged-in user, I would like to be able to update one of my languages, so that I can increase my proficiency level as I learn and change which language is marked as primary.
 ### Acceptance Criteria
 - When I am logged in and viewing my profile, I will see a button near my listed languages that says "Edit."
 - When I click this button, a modal will appear that lists my languages and proficiency levels.
 - I can click on the proficiency level of any previously added language and select a new proficiency level from a dropdown menu.
+- I can also click a radio button next to the language to mark it as my primary learning language.
 - If I make a change, there will be a button at the bottom of the form that says "Save Changes." When clicked, it will submit the form.
 - The modal will close and I will see my changes reflected on my profile page.
 ## D: Remove a Language
@@ -56,10 +57,33 @@ As a registered and logged-in user, I would like to be able to remove a language
 ### Acceptance Criteria
 - When I am logged in and viewing my profile, I will see a button near my listed languages that says "Edit."
 - When I click this button, a modal will appear that lists my languages and proficiency levels.
-- Next to each previously added language, there will be a small garbage can icon. When clicked, this will open a modal that asks if I am sure I want to remove this language from my profile.
+- Next to each previously added language, there will be a small garbage can icon, except for the language currently marked as primary, which can not be deleted. This is to ensure that every user has at least one native language and at least one learning language listed on his or her profile. 
+- When I click the garbage can icon, a modal will appear that asks if I am sure I want to remove this language from my profile.
 - At the bottom of the modal, there will be two buttons, one that says "No," and one that says "Yes."
 - If I click no, no changes are made and the modal will close.
 - If I click yes, the language will be removed from my languages and the confirmation modal will close. There will be a button at the bottom of the form that says "Save Changes." When clicked, the modal will close and I will see my changes reflected on my profile page.
+# Messages
+## C: Send a message
+As a user, I want to be able to send a message to another user to introduce myself or make plans to have conversation practice.
+### Acceptance Criteria
+- When I'm viewing another user's profile, there will be a button that says, "Message." When I click this button, a modal will appear with a text area for my message and two buttons, one that says "Cancel" and one that says "Send." 
+- Hitting cancel will close the modal.
+- Hitting send will send my message to the other user.
+## R: Read messages
+As a user, I want to be able to read my messages so that I can respond.
+### Acceptance Criteria
+- In the user dropdown menu, there will be a menu item for messages.
+- When I click this menu item, I will be brought to my inbox. On the left side of the screen, there will be a list of my conversations with other users.
+- When I click on a conversation, the messages shared between me and the other user will be displayed in the pane on the right.
+## D: Delete messages
+As a user, I want to be able to delete messages so that I can keep my inbox clean.
+### Acceptance Criteria
+- When I click on a message, a small trash can icon will appear to the right of it.
+- When I click on the trash can, the single message will be deleted on my end.
+- When I hover over a conversation, a small trash can icon will appear.
+- When I click on the trash can, a modal will appear asking me if I'm sure I want to delete the conversation.
+- If I click yes, the conversation will be deleted from my inbox.
+- If I click no, the modal will close and the conversation will not be deleted from my inbox.
 # Search
 ## Search by Username
 As a user, I want to be able to search for other users by username, so I can find specific conversation partners.
