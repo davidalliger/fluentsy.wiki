@@ -1,3 +1,7 @@
+# Profiles
+## C: Create a Profile
+As a registered and logged-in user, I want to be able to create a profile so that I can express myself.
+### Acceptance Criteria,
 # Languages
 ## C: Add a Language
 As a registered and logged-in user, I want to be able to add a language to my profile, so that I can advertise to prospective conversation partners that I would like to practice speaking in this language.
